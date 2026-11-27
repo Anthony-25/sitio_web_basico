@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pizzeria rd</title>
+  </head>
+  <body>
+    <main class="main">
+      <h1 class="main__title">Pagina de pedidos</h1>
+
+      <section class="container">
+        <form class="form">
+          <input type="text" placeholder="Ingresa su nombre" class="form__input" name="fname" />
+          <input
+            type="text"
+            placeholder="Ingresa su apellido"
+            class="form__input"
+            name="lname"
+          /><br />
+          <input type="radio" name="gender" value="F" />Femenino<br />
+          <input type="radio" name="gender" value="M" />Masculino<br />
+      
+          <br />
+          <label>Ingredientes extra</label>
+          <br />
+          <input type="checkbox" name="ingredientes" value="Queso" />Queso
+          <input type="checkbox" name="ingredientes" value="Jamon" />Jamon
+          <input type="checkbox" name="ingredientes" value="Pepperoni" />Pepperoni
+          <input type="checkbox" name="ingredientes" value="Champinones" />Champinones
+          <br />
+          <br/>
+          <select name="pizzas">
+            <option value="margarita">Margarita</option>
+            <option value="hawaiana">Hawaiana</option>
+            <option value="criolla">Criolla</option>
+          </select>
+          <br/>
+          <br />
+          <textarea name="comments"></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+<script type="module" src="/src/main.js"></script>
+  </body>
+</html>
